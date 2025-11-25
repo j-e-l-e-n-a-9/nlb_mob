@@ -1,0 +1,5 @@
+<TABLE id="table-3" class="table table-hover">
+<TR><TH>Date</TH><TH>2025-11-13</TH></TR>
+<TR><TD>Passed</TD><TD>20</TD></TR>
+<TR><TD>Fail</TD><TD>18</TD><TR>
+</TABLE>

@@ -1,0 +1,25 @@
+<TABLE id="table-1" class="table table-hover">
+<THead>
+<TR><TH>Scenario name</TH><TH>Result</TH></TR>
+</THead>
+<TBody>
+<TR><TD>Foreign_Payments_Payment_To_SI_Account-Foreign_Currency_Currency_Exists_On_The_Account</TD><TD>FAIL</TD></TR>
+<TR><TD>Payments_Foreign_Payments-Input_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Payments_Foreign_Payments-Modify_Data_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>GRADUAL_SAVINGS_ACCOUNTS-STATEMANTS-DOWNLOADS_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Gradual_Savings-Transactions-Details_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Gradual_Savings-Transactions-Details-Complaint_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Payments_Own_Account_Transfer-Confirmation_invalid_Then_Confirm[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Product_Summmary-Current_Accounts_List_[MOB_ANDROID]_1</TD><TD>FAIL</TD></TR>
+<TR><TD>Product_Summary-Savings_Accounts_List_[MOB_ANDROID]_1</TD><TD>FAIL</TD></TR>
+<TR><TD>Product_Summary-Vita_Insurance_List_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Product_Summary-Term_Deposit_List_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Payments_Recipient_Save_New_Recipient_Foreign_Payment_NON_EGP_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Payments_Recipient_Update_And_Edit_Recipient_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Payments_Recipient_Repeat_Payment_From_Last_5_Payments_Of_Recipient_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Payments_SEPA_Payments-Input_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Savings_Accounts-Details_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>Term_Deposits_Accounts-Details-Financial_Details_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+<TR><TD>VITA_INSURANCE_ACCOUNTS-STATEMANTS-DOWNLOADS_[MOB_ANDROID]</TD><TD>FAIL</TD></TR>
+</TBody>
+</TABLE>
